@@ -11,9 +11,18 @@ CE FACE SCRIPTUL (cosine_similarity_tesco.py)
 5. Calculeaza matricea de similaritate cosinus 170 x 170 (cosine_similarity din scikit-learn) si o salveaza in similarity_matrix.csv.
 6. Afiseaza cele mai asemanatoare 10 perechi de produse.
 
-RULARE
-pip install scikit-learn pandas
-python cosine_similarity_tesco.py
+RULARE (in ordinea aceasta)
+1. (Optional) Creeaza si activeaza un mediu virtual Python:
+     python3 -m venv .venv
+     source .venv/bin/activate
+2. Instaleaza bibliotecile din requirements.txt (scikit-learn si pandas):
+     pip install -r requirements.txt
+3. Ruleaza scriptul, din folderul in care se afla tesco_sample.json:
+     python cosine_similarity_tesco.py
+4. Rezultat: in terminal apar numarul de produse folosite, dimensiunea matricei si cele mai asemanatoare 10 perechi, iar in folder se creeaza similarity_matrix.csv.
+
+SURSA
+Scriptul a fost adaptat dupa tutorialul "Document Similarity Using Cosine Similarity" (Sandani Fernando, Medium): TF-IDF + cosine_similarity din scikit-learn. Fata de tutorial, textele vin din campul "description" din fisierul JSON si au fost curatate de HTML.
 
 REZULTATE (exemple de produse asemanatoare)
 1. Bondi Sands Aero Self Tanning Foam 225Ml  <->  Bondi Sands 1 Hour Express Foam 225Ml
